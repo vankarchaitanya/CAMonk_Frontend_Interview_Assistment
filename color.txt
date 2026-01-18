@@ -1,0 +1,12 @@
+| UI Element                    | Color Choice           | Rationale                                               |
+| ----------------------------- | ---------------------- | ------------------------------------------------------- |
+| **Page Background**           | `#ffffff`              | Clean, neutral, makes other colors pop.                 |
+| **Sidebar Background**        | `#00171f`              | Very dark, creates strong separation from main content. |
+| **Sidebar Text / Icons**      | `#ffffff`              | High contrast for readability.                          |
+| **Header / Navbar**           | `#003459`              | Dark blue, distinguishes header from page background.   |
+| **Primary Buttons / CTA**     | `#007ea7`              | Medium blue, noticeable but not too aggressive.         |
+| **Button Hover / Active**     | `#00a8e8`              | Bright cyan, draws attention when interactive.          |
+| **Card Background**           | `#ffffff`              | Keep it neutral, with shadow for depth.                 |
+| **Card Accent / Badge / Tag** | `#007ea7` or `#00a8e8` | Highlights categories or statuses.                      |
+| **Text Primary**              | `#00171f`              | Dark color for high readability.                        |
+| **Text Secondary**            | `#003459`              | Medium contrast for secondary info.                     |
